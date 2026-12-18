@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>Shortcut Redirect</title>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const name = params.get("name");
+    if (name) {
+      window.location.href = "shortcuts://run-shortcut?name=" + encodeURIComponent(name);
+    }
+  </script>
+</head>
+<body>
+  <p>ショートカットを起動しています...</p>
+</body>
+</html>
